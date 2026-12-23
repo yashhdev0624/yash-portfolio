@@ -1,0 +1,316 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #050d1c;
+    color: white;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #050d1c;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #168fff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #168fff;
+}
+
+
+/* HORIZONTAL LINE */
+
+.line {
+    height: 2px;
+    margin: 0 5%;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #168fff,
+        #263b5d,
+        transparent
+    );
+}
+
+
+/* BANNER SECTION */
+
+.banner {
+    width: 100%;
+    background-color: #050d1c;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 75px 8%;
+    background-color: #f4f7fc;
+    color: #101d35;
+}
+
+#about > h1 {
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap: 70px;
+}
+
+
+/* PROFILE PHOTO */
+
+.profile {
+    width: 320px;
+    flex-shrink: 0;
+    padding: 10px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.profile img {
+    width: 100%;
+    height: 390px;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 10px;
+}
+
+
+/* ABOUT INFORMATION */
+
+.about-info {
+    flex: 1;
+    max-width: 600px;
+}
+
+.about-info h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.about-info h2 span { font-size: 36px;
+    color: #168fff;
+}
+
+.about-info h3 {
+    color: #168fff;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.about-info p {
+    color: #526078;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+
+/* CONTACT BUTTON */
+
+.contact-btn {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 12px 25px;
+
+    background-color: #087fe5;
+    color: white;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #045bb0;
+    transform: translateY(-3px);
+}
+
+
+/* CONTACT FOOTER */
+
+footer {
+    background-color: #050d1c;
+    padding: 65px 8% 25px;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.footer-subtitle {
+    color: #aab8cd;
+    margin-top: 12px;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.contact-item h3 {
+    color: #168fff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-item p {
+    color: white;
+    font-size: 15px;
+}
+
+.footer-line {
+    height: 1px;
+    background-color: #263b5d;
+    margin: 45px 0 20px;
+}
+
+.copyright {
+    color: #8292aa;
+    font-size: 13px;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .about-container {
+        gap: 35px;
+    }
+
+    .profile {
+        width: 260px;
+    }
+
+    .profile img {
+        height: 330px;
+    }
+
+    .about-info h2 {
+        font-size: 29px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 25px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile {
+        width: 250px;
+    }
+
+    .about-info {
+        text-align: center;
+    }
+
+    #about {
+        padding: 50px 7%;
+    }
+
+    #about > h1 {
+        font-size: 28px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+}
